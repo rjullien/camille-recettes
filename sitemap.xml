@@ -67,6 +67,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/courgette-frite.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/crepes-courgettes.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -109,6 +115,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/fondu-poireaux.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/galette-courge.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/gnocchis-ma-recette.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -128,6 +146,12 @@
   </url>
   <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/gratin-courgettes-riz.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/gratin-dauphinois.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
