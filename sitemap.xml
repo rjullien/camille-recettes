@@ -253,6 +253,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/poisson-blanc.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/pommes-confiture-myrtilles.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -295,6 +301,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/poulet-roti.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/quiche-legere-fromage-blanc.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -314,6 +326,12 @@
   </url>
   <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/risotto-tomate.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/roti-de-porc.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -350,6 +368,12 @@
   </url>
   <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/saumon-courgette.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/saumon-en-papillote.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
