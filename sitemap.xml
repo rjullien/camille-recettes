@@ -175,6 +175,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/nouille-crevette.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/pain-depices.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -242,6 +248,18 @@
   </url>
   <url>
     <loc>https://rjullien.github.io/camille-recettes/recettes/potee-au-chou.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/poulet-carotte-miel.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rjullien.github.io/camille-recettes/recettes/poulet-citron.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

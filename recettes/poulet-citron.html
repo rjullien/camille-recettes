@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Poulet doré au citron et à l'ail avec des courgettes, servi avec du riz.">
+    <meta property="og:title" content="Poulet Citron - Les Recettes de Camille">
+    <meta property="og:description" content="Poulet doré au citron et à l'ail avec des courgettes, servi avec du riz.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://rjullien.github.io/camille-recettes/recettes/poulet-citron.html">
+    <title>Poulet Citron - Les Recettes de Camille</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../images/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Recettes">
+    <meta name="theme-color" content="#4A7C59">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <main class="main-content">
+        <div class="container">
+            <a href="../index.html" class="recipe-back-link">← Recettes</a>
+
+            <h1 class="recipe-main-title">Poulet Citron</h1>
+            <div style="text-align:center;margin-bottom:1rem;"><span style="background:#fff3e0;color:#e65100;padding:4px 12px;border-radius:12px;font-size:0.85rem;font-weight:600;margin-right:8px;">🔥 Rapide</span></div>
+
+            <div class="recipe-info-line">
+                <span class="info-chip info-chip--time">⏱️ 10 min</span>
+                <span class="info-chip info-chip--time">🔥 25 min</span>
+                <span class="info-chip info-chip--serves">👥 2 pers.</span>
+                <span class="info-chip info-chip--category">🍝 Plat</span>
+            </div>
+
+            <section class="ingredients-section">
+                <h2 class="section-title">Ingrédients</h2>
+                <ul class="ingredients-list"><li><div class="check-circle"></div><span class="ingredient-text">2 blancs de poulet</span></li><li><div class="check-circle"></div><span class="ingredient-text">2 courgettes</span></li><li><div class="check-circle"></div><span class="ingredient-text">1 citron (le jus)</span></li><li><div class="check-circle"></div><span class="ingredient-text">1 gousse d'ail</span></li><li><div class="check-circle"></div><span class="ingredient-text">150 g de riz</span></li><li><div class="check-circle"></div><span class="ingredient-text">Huile d'olive, sel, poivre</span></li></ul>
+            </section>
+
+            <section class="preparation-section">
+                <h2 class="section-title">Préparation</h2>
+                <ul class="steps-list"><li class="step-item"><div class="step-number">1</div><div class="step-text">Couper les courgettes en demi-rondelles et le poulet en petits morceaux.</div></li><li class="step-item"><div class="step-number">2</div><div class="step-text">Faire revenir les courgettes 10 min dans un filet d'huile, saler, poivrer, puis réserver.</div></li><li class="step-item"><div class="step-number">3</div><div class="step-text">Faire dorer les morceaux de poulet 8 min.</div></li><li class="step-item"><div class="step-number">4</div><div class="step-text">Ajouter l'ail et le jus de citron, puis les courgettes, et laisser mijoter 3 min.</div></li><li class="step-item"><div class="step-number">5</div><div class="step-text">Cuire le riz et, une fois cuit, l'ajouter à la poêle.</div></li></ul>
+            </section>
+
+            <div class="download-buttons">
+                <button type="button" class="pdf-button" onclick="printRecipe('Poulet_Citron')">📄 PDF</button>
+                <button type="button" class="pdf-button img-button" onclick="downloadRecipeAsImage('Poulet_Citron')">🖼️ IMG</button>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer"><div class="container"><p>Fait avec ❤️ par Camille</p></div></footer>
+    <script src="../js/app.js?v=20"></script>
+</body>
+</html>
