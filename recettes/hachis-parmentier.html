@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hachis parmentier maison : viande de bœuf mijotée à la carotte et au vin blanc, purée onctueuse gratinée. Le plat familial réconfortant qui se congèle.">
+    <meta property="og:title" content="Hachis Parmentier - Les Recettes de Camille">
+    <meta property="og:description" content="Viande de bœuf mijotée à la carotte et au vin blanc, purée onctueuse gratinée. Le plat familial qui se congèle.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://rjullien.github.io/camille-recettes/recettes/hachis-parmentier.html">
+    <title>Hachis Parmentier - Les Recettes de Camille</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../images/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Recettes">
+    <meta name="theme-color" content="#4A7C59">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <main class="main-content">
+        <div class="container">
+            <a href="../index.html" class="recipe-back-link">← Recettes</a>
+
+            <!-- Bandeau visuel -->
+            <div class="recipe-hero-image" style="background:var(--gradient-placeholder);display:flex;align-items:center;justify-content:center;font-size:4rem;">🥧</div>
+
+            <h1 class="recipe-main-title">Hachis Parmentier</h1>
+
+            <div class="recipe-info-line">
+                <span class="info-chip info-chip--time">⏱️ 30 min</span>
+                <span class="info-chip info-chip--time">🔥 25 min</span>
+                <span class="info-chip info-chip--serves">👥 5-6 pers.</span>
+                <span class="info-chip info-chip--category">🍽️ Plat</span>
+                <span class="info-chip info-chip--tag">🧊 Se congèle</span>
+            </div>
+
+            <section class="ingredients-section">
+                <h2 class="section-title">Ingrédients</h2>
+                <h3 style="margin:1rem 0 0.5rem;font-size:1rem;color:#8b6914;">Garniture (viande)</h3>
+                <ul class="ingredients-list">
+                    <li><div class="check-circle"></div><span class="ingredient-text">600 g de bœuf haché</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">1 oignon</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">2 gousses d'ail</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">1 carotte</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">3 cs de sauce tomate
+                        👉 <a href="sauce-tomate.html" style="color:#8b6914;font-weight:600;text-decoration:underline;">Voir la recette de sauce tomate</a></span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">10 cl de vin blanc</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">100 ml de bouillon de bœuf</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">Poivre</span></li>
+                </ul>
+                <h3 style="margin:1.5rem 0 0.5rem;font-size:1rem;color:#8b6914;">Purée</h3>
+                <ul class="ingredients-list">
+                    <li><div class="check-circle"></div><span class="ingredient-text">1,2 kg de pommes de terre</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">25 cl de lait</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">80 g de beurre (doux)</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">Muscade</span></li>
+                </ul>
+                <h3 style="margin:1.5rem 0 0.5rem;font-size:1rem;color:#8b6914;">Dessus</h3>
+                <ul class="ingredients-list">
+                    <li><div class="check-circle"></div><span class="ingredient-text">Fromage râpé</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">Chapelure</span></li>
+                </ul>
+            </section>
+
+            <section class="preparation-section">
+                <h2 class="section-title">Préparation</h2>
+                <ul class="steps-list">
+                    <li class="step-item"><div class="step-number">1</div><div class="step-text">Émincer l'oignon et l'ail. Couper la carotte en fines rondelles (mandoline).</div></li>
+                    <li class="step-item"><div class="step-number">2</div><div class="step-text">Faire revenir le bœuf haché à feu vif jusqu'à coloration.</div></li>
+                    <li class="step-item"><div class="step-number">3</div><div class="step-text">Ajouter l'oignon, l'ail et la carotte, faire revenir 5 min.</div></li>
+                    <li class="step-item"><div class="step-number">4</div><div class="step-text">Verser le vin blanc et laisser évaporer. Ajouter le bouillon + poivre, mijoter 10-15 min, puis ajouter la sauce tomate.</div></li>
+                    <li class="step-item"><div class="step-number">5</div><div class="step-text">Cuire les pommes de terre à l'eau bouillante salée ~20 min. Égoutter, écraser avec le lait, le beurre et la muscade.</div></li>
+                    <li class="step-item"><div class="step-number">6</div><div class="step-text">Beurrer un plat : une couche de purée, la viande, puis purée par-dessus.</div></li>
+                    <li class="step-item"><div class="step-number">7</div><div class="step-text">Parsemer de fromage râpé et de chapelure.</div></li>
+                    <li class="step-item"><div class="step-number">8</div><div class="step-text">Enfourner 25 min à 200 °C (5 min de gril pour gratiner).</div></li>
+                </ul>
+            </section>
+
+            <div class="export-buttons" style="text-align:center;margin:2rem 0;">
+                <button onclick="exportPDF()" class="export-btn" style="padding:12px 24px;border:none;border-radius:12px;background:#2d5016;color:white;font-size:0.95rem;cursor:pointer;margin:0.5rem;">📄 Télécharger PDF</button>
+                <button onclick="exportImage()" class="export-btn" style="padding:12px 24px;border:none;border-radius:12px;background:#8b6914;color:white;font-size:0.95rem;cursor:pointer;margin:0.5rem;">🖼️ Télécharger Image</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>
