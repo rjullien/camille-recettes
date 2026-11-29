@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recette fusionnée : une base de viande, deux plats — lasagnes et hachis parmentier. Le batch cooking malin pour la semaine.">
+    <meta property="og:title" content="Lasagnes + Hachis Parmentier (recette fusionnée) - Les Recettes de Camille">
+    <meta property="og:description" content="Une base de viande commune pour préparer lasagnes ET hachis parmentier — le batch cooking malin.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://rjullien.github.io/camille-recettes/recettes/batch-lasagnes-hachis.html">
+    <title>Lasagnes + Hachis Parmentier (Menu Batch) - Les Recettes de Camille</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        /* --- Styles spécifiques à la page batch (ne touchent pas le reste du site) --- */
+        .batch-hero { display:flex; align-items:center; justify-content:center; flex-direction:column;
+            background:var(--gradient-placeholder); border-radius:16px; height:210px; margin-bottom:var(--spacing-lg); }
+        .batch-hero .big { font-size:3.2rem; }
+        .batch-hero .lbl { font-family:var(--font-titles); font-weight:700; letter-spacing:.10em;
+            text-transform:uppercase; font-size:.82rem; color:var(--green-main); margin-top:4px; }
+        .batch-intro { text-align:center; color:var(--text-secondary); font-family:var(--font-body);
+            max-width:640px; margin:0 auto var(--spacing-xl); line-height:1.6; }
+        .batch-repart { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:var(--spacing-xl); }
+        .batch-repart .part { flex:1; min-width:220px; background:var(--sand-light); border-radius:var(--radius-md);
+            padding:16px 20px; border-left:4px solid var(--green-main); font-family:var(--font-body); }
+        .batch-repart .part b { font-family:var(--font-titles); color:var(--text-main); }
+        .batch-plats { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:var(--spacing-xl); }
+        @media(max-width:640px){ .batch-plats{ grid-template-columns:1fr; } }
+        .plat-card { background:var(--sand-light); border-radius:var(--radius-md); padding:20px; }
+        .plat-card h3 { margin:0 0 2px; font-family:var(--font-titles); font-size:1.15rem; color:var(--green-main); }
+        .plat-parts { display:inline-block; background:rgba(212,118,78,.12); color:var(--terracotta);
+            border-radius:var(--radius-pill); padding:2px 12px; font-size:.8rem; font-weight:600; margin:6px 0 12px; font-family:var(--font-body); }
+        .plat-card ul { list-style:none; padding:0; margin:0; }
+        .plat-card li { padding:6px 0 6px 18px; position:relative; font-family:var(--font-body);
+            font-size:.95rem; border-bottom:1px solid rgba(107,99,96,.08); }
+        .plat-card li:last-child { border-bottom:none; }
+        .plat-card li:before { content:"•"; position:absolute; left:2px; color:var(--green-main); font-weight:700; }
+        /* --- Déroulé en 3 colonnes : numéro | tag | texte --- */
+        .batch-steps { list-style:none; padding:0; margin:0; }
+        .batch-step { display:grid; grid-template-columns:34px 96px 1fr; gap:12px; align-items:start; margin-bottom:16px; }
+        .batch-step .step-number { margin-top:0; }
+        .batch-tag { display:inline-flex; align-items:center; justify-content:center; background:var(--green-main);
+            color:#fff; border-radius:var(--radius-pill); padding:5px 8px; font-family:var(--font-body);
+            font-weight:600; font-size:.78rem; text-align:center; line-height:1.15; }
+        .batch-step .step-text { font-family:var(--font-body); color:var(--text-main); line-height:1.6; }
+        @media(max-width:640px){
+            .batch-step { grid-template-columns:30px 1fr; }
+            .batch-step .step-number { grid-row:1 / span 2; }
+            .batch-step .batch-tag { grid-column:2; justify-self:start; }
+            .batch-step .step-text { grid-column:2; }
+        }
+    </style>
+</head>
+<body>
+    <main class="main-content">
+        <div class="container">
+            <a href="../index.html" class="recipe-back-link">← Recettes</a>
+
+            <!-- Bandeau visuel -->
+            <div class="batch-hero">
+                <div class="big">🍱</div>
+                <div class="lbl">Menu Batch · Recette fusionnée</div>
+            </div>
+
+            <h1 class="recipe-main-title">Lasagnes + Hachis Parmentier</h1>
+
+            <div class="recipe-info-line">
+                <span class="info-chip info-chip--serves">🍱 1 base → 2 plats</span>
+                <span class="info-chip info-chip--time">👥 ~12 parts</span>
+                <span class="info-chip info-chip--tag">🧊 Se congèle</span>
+            </div>
+
+            <p class="batch-intro">Une seule base de viande mijotée, partagée en deux pour préparer <strong>des lasagnes</strong> et <strong>un hachis parmentier</strong>. Le batch cooking malin : on cuisine une fois, on mange pour la semaine.</p>
+
+            <!-- 1 · Base commune -->
+            <section class="ingredients-section">
+                <h2 class="section-title">1 · La base commune</h2>
+                <ul class="ingredients-list">
+                    <li><div class="check-circle"></div><span class="ingredient-text">1,2 kg de bœuf haché (2 paquets)</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">3 oignons · 6 gousses d'ail · 3 carottes</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">20 cl de vin blanc · 200 ml de bouillon de bœuf</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">Poivre</span></li>
+                </ul>
+            </section>
+
+            <!-- 2 · Répartition -->
+            <h2 class="section-title">2 · La répartition</h2>
+            <div class="batch-repart">
+                <div class="part"><b>Part A — 600 g</b><br>→ Lasagne</div>
+                <div class="part"><b>Part B — 600 g</b><br>→ Hachis</div>
+            </div>
+
+            <!-- 3 · Les plats obtenus -->
+            <h2 class="section-title">3 · Les plats obtenus</h2>
+            <div class="batch-plats">
+                <div class="plat-card">
+                    <h3>Lasagne</h3>
+                    <span class="plat-parts">6 parts</span>
+                    <ul>
+                        <li>10 feuilles de lasagne (3 couches)</li>
+                        <li>500 ml de béchamel (50 g beurre + 50 g farine + 500 ml lait)</li>
+                        <li>500 ml de sauce tomate (mélangée à la viande)</li>
+                        <li>Fromage râpé + chapelure</li>
+                    </ul>
+                </div>
+                <div class="plat-card">
+                    <h3>Hachis parmentier</h3>
+                    <span class="plat-parts">~6 parts</span>
+                    <ul>
+                        <li>1,2 kg de pommes de terre (purée)</li>
+                        <li>25 cl de lait · 80 g de beurre · muscade</li>
+                        <li>3 cs de sauce tomate (mélangée à la viande)</li>
+                        <li>Montage purée / viande / purée</li>
+                        <li>Fromage râpé + chapelure</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 4 · Le déroulé -->
+            <section class="preparation-section">
+                <h2 class="section-title">4 · Le déroulé</h2>
+                <ul class="batch-steps">
+                    <li class="batch-step">
+                        <div class="step-number">1</div>
+                        <span class="batch-tag">Prépa</span>
+                        <div class="step-text">Éplucher et couper les pommes de terre en gros morceaux. Émincer l'ail et l'oignon. Couper les carottes en fines rondelles à la mandoline. Beurrer les 2 plats.</div>
+                    </li>
+                    <li class="batch-step">
+                        <div class="step-number">2</div>
+                        <span class="batch-tag">Hachis</span>
+                        <div class="step-text">Cuire les pommes de terre à l'eau bouillante salée ~20 min.</div>
+                    </li>
+                    <li class="batch-step">
+                        <div class="step-number">3</div>
+                        <span class="batch-tag">Base</span>
+                        <div class="step-text">Faire revenir le bœuf haché à feu vif jusqu'à coloration. Ajouter l'ail et l'oignon émincés + les carottes, faire revenir 5 min. Verser 20 cl de vin blanc, laisser évaporer. Ajouter 200 ml de bouillon de bœuf + poivre, mijoter 10-15 min à feu doux.</div>
+                    </li>
+                    <li class="batch-step">
+                        <div class="step-number">4</div>
+                        <span class="batch-tag">Lasagne</span>
+                        <div class="step-text">Béchamel — mettre le fouet et retirer le couvercle : 50 g de beurre en morceaux → 2 min / 90 °C / vit 1. Repos 1 min. + 50 g de farine → 30 s / vit 3. + 500 ml de lait → 10 min / 90 °C / vit 2. Sel, poivre, muscade.</div>
+                    </li>
+                    <li class="batch-step">
+                        <div class="step-number">5</div>
+                        <span class="batch-tag">Hachis</span>
+                        <div class="step-text">Égoutter les pommes de terre, les écraser dans la casserole avec 25 cl de lait + 80 g de beurre + muscade.</div>
+                    </li>
+                    <li class="batch-step">
+                        <div class="step-number">6</div>
+                        <span class="batch-tag">Lasagne</span>
+                        <div class="step-text">Mélanger la Part A + 500 ml de sauce tomate et laisser mijoter pour que ça se lie et épaississe. Monter 3 couches feuille / béchamel / viande, finir par béchamel + fromage + chapelure.</div>
+                    </li>
+                    <li class="batch-step">
+                        <div class="step-number">7</div>
+                        <span class="batch-tag">Hachis</span>
+                        <div class="step-text">Mélanger la Part B + 3 cs de sauce tomate. Dans le plat : une couche de purée, la viande, puis purée par-dessus. Fromage + chapelure.</div>
+                    </li>
+                    <li class="batch-step">
+                        <div class="step-number">8</div>
+                        <span class="batch-tag">Four</span>
+                        <div class="step-text">Enfourner les 2 plats à 200 °C pendant 25 min (+ 5 min de gril pour gratiner). Laisser reposer 10 min avant de couper.</div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 5 · Portions & congélation -->
+            <section class="ingredients-section">
+                <h2 class="section-title">5 · Portions & congélation</h2>
+                <ul class="ingredients-list">
+                    <li><div class="check-circle"></div><span class="ingredient-text">Barquettes : ~300-350 g/part (femme) · ~400-450 g/part (homme)</span></li>
+                    <li><div class="check-circle"></div><span class="ingredient-text">Tout au congélo, 1 part au frigo pour le lendemain</span></li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>
