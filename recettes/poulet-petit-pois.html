@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Poulet, petits pois et orzo mijotés au bouillon, fromage frais aux herbes et citron.">
+    <meta property="og:title" content="Poulet Petit Pois - Les Recettes de Camille">
+    <meta property="og:description" content="Poulet, petits pois et orzo mijotés au bouillon, fromage frais aux herbes et citron.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://rjullien.github.io/camille-recettes/recettes/poulet-petit-pois.html">
+    <title>Poulet Petit Pois - Les Recettes de Camille</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../images/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Recettes">
+    <meta name="theme-color" content="#4A7C59">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <main class="main-content">
+        <div class="container">
+            <a href="../index.html" class="recipe-back-link">← Recettes</a>
+
+            <h1 class="recipe-main-title">Poulet Petit Pois</h1>
+            <div style="text-align:center;margin-bottom:1rem;"><span style="background:#e8f5e9;color:#2e7d32;padding:4px 12px;border-radius:12px;font-size:0.85rem;font-weight:600;margin-right:8px;">🌱 Légumes du jardin</span></div>
+
+            <div class="recipe-info-line">
+                <span class="info-chip info-chip--time">⏱️ 15 min</span>
+                <span class="info-chip info-chip--time">🔥 10 min</span>
+                <span class="info-chip info-chip--serves">👥 2 pers.</span>
+                <span class="info-chip info-chip--category">🍝 Plat</span>
+            </div>
+
+            <section class="ingredients-section">
+                <h2 class="section-title">Ingrédients</h2>
+                <ul class="ingredients-list"><li><div class="check-circle"></div><span class="ingredient-text">2 filets de poulet (≈300 g)</span></li><li><div class="check-circle"></div><span class="ingredient-text">1 oignon</span></li><li><div class="check-circle"></div><span class="ingredient-text">1 gousse d'ail</span></li><li><div class="check-circle"></div><span class="ingredient-text">150 g de petits pois</span></li><li><div class="check-circle"></div><span class="ingredient-text">80 g de blé (orzo)</span></li><li><div class="check-circle"></div><span class="ingredient-text">250 ml de bouillon de volaille</span></li><li><div class="check-circle"></div><span class="ingredient-text">2 cs de fromage frais aux herbes</span></li><li><div class="check-circle"></div><span class="ingredient-text">1 cs de vinaigre balsamique</span></li><li><div class="check-circle"></div><span class="ingredient-text">Une noix de beurre</span></li><li><div class="check-circle"></div><span class="ingredient-text">Quelques gouttes de jus de citron</span></li><li><div class="check-circle"></div><span class="ingredient-text">Sel, poivre</span></li></ul>
+            </section>
+
+            <section class="preparation-section">
+                <h2 class="section-title">Préparation</h2>
+                <ul class="steps-list"><li class="step-item"><div class="step-number">1</div><div class="step-text">Préparer le bouillon avec de l'eau chaude.</div></li><li class="step-item"><div class="step-number">2</div><div class="step-text">Couper les filets de poulet en morceaux. Ciseler l'oignon et l'ail.</div></li><li class="step-item"><div class="step-number">3</div><div class="step-text">Faire fondre une noix de beurre dans une casserole et y faire revenir le poulet 4 min ; réserver.</div></li><li class="step-item"><div class="step-number">4</div><div class="step-text">Faire fondre une nouvelle noix de beurre, faire revenir l'oignon 3 min, ajouter le blé et l'ail 2 min.</div></li><li class="step-item"><div class="step-number">5</div><div class="step-text">Déglacer avec 1 cs de vinaigre balsamique.</div></li><li class="step-item"><div class="step-number">6</div><div class="step-text">Ajouter le bouillon, les petits pois et poivrer ; baisser le feu, couvrir et cuire 10 min.</div></li><li class="step-item"><div class="step-number">7</div><div class="step-text">Ajouter le poulet, le fromage frais et quelques gouttes de jus de citron.</div></li></ul>
+            </section>
+
+            <div class="download-buttons">
+                <button type="button" class="pdf-button" onclick="printRecipe('Poulet_Petit_Pois')">📄 PDF</button>
+                <button type="button" class="pdf-button img-button" onclick="downloadRecipeAsImage('Poulet_Petit_Pois')">🖼️ IMG</button>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer"><div class="container"><p>Fait avec ❤️ par Camille</p></div></footer>
+    <script src="../js/app.js?v=20"></script>
+</body>
+</html>
