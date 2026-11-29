@@ -1,0 +1,15 @@
+{
+  "name": "Les Recettes de Camille",
+  "short_name": "Recettes",
+  "description": "Mon carnet de recettes maison",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F4EF",
+  "theme_color": "#4A7C59",
+  "icons": [
+    { "src": "images/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "images/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
