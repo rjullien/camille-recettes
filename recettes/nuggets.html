@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nuggets de poulet maison panés (farine, huile, chapelure, paprika fumé), cuits à l'air fryer.">
+    <meta property="og:title" content="Nuggets - Les Recettes de Camille">
+    <meta property="og:description" content="Nuggets de poulet maison panés (farine, huile, chapelure, paprika fumé), cuits à l'air fryer.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://rjullien.github.io/camille-recettes/recettes/nuggets.html">
+    <title>Nuggets - Les Recettes de Camille</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="manifest" href="../manifest.json">
+    <link rel="apple-touch-icon" href="../images/icons/apple-touch-icon.png">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Recettes">
+    <meta name="theme-color" content="#4A7C59">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <main class="main-content">
+        <div class="container">
+            <a href="../index.html" class="recipe-back-link">← Recettes</a>
+
+            <h1 class="recipe-main-title">Nuggets</h1>
+            <div style="text-align:center;margin-bottom:1rem;"><span style="background:#fff3e0;color:#e65100;padding:4px 12px;border-radius:12px;font-size:0.85rem;font-weight:600;margin-right:8px;">🍟 Air Fryer</span></div>
+
+            <div class="recipe-info-line">
+                <span class="info-chip info-chip--time">⏱️ 10 min</span>
+                <span class="info-chip info-chip--time">🔥 15 min</span>
+                <span class="info-chip info-chip--serves">👥 2 pers.</span>
+                <span class="info-chip info-chip--category">🍟 Encas</span>
+            </div>
+
+            <section class="ingredients-section">
+                <h2 class="section-title">Ingrédients</h2>
+                <ul class="ingredients-list"><li><div class="check-circle"></div><span class="ingredient-text">2 filets de poulet</span></li><li><div class="check-circle"></div><span class="ingredient-text">5 cs de farine</span></li><li><div class="check-circle"></div><span class="ingredient-text">3 cs d'huile</span></li><li><div class="check-circle"></div><span class="ingredient-text">8 cs de chapelure</span></li><li><div class="check-circle"></div><span class="ingredient-text">1 cc de paprika fumé</span></li></ul>
+            </section>
+
+            <section class="preparation-section">
+                <h2 class="section-title">Préparation</h2>
+                <ul class="steps-list"><li class="step-item"><div class="step-number">1</div><div class="step-text">Couper le poulet en morceaux.</div></li><li class="step-item"><div class="step-number">2</div><div class="step-text">Préparer 3 assiettes creuses : la farine, l'huile, la chapelure mélangée au paprika.</div></li><li class="step-item"><div class="step-number">3</div><div class="step-text">Rouler les morceaux de poulet dans la farine, puis dans l'huile, puis dans la chapelure.</div></li><li class="step-item"><div class="step-number">4</div><div class="step-text">Mettre les nuggets dans l'air fryer 15 min à 180 °C.</div></li></ul>
+            </section>
+
+            <div class="download-buttons">
+                <button type="button" class="pdf-button" onclick="printRecipe('Nuggets')">📄 PDF</button>
+                <button type="button" class="pdf-button img-button" onclick="downloadRecipeAsImage('Nuggets')">🖼️ IMG</button>
+            </div>
+        </div>
+    </main>
+    <footer class="site-footer"><div class="container"><p>Fait avec ❤️ par Camille</p></div></footer>
+    <script src="../js/app.js?v=20"></script>
+</body>
+</html>
